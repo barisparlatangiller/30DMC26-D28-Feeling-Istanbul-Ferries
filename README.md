@@ -1,7 +1,7 @@
 # Where the continents meet · Kavuşmanın Coğrafyası
 
 **#30DayMapChallenge 2026 · Day 28 · Feeling · İstanbul**
-Live: https://barisparlatangiller.github.io/30dmc26-d28-feeling-istanbul-ferries/
+Live: https://barisparlatangiller.github.io/30DMC26-D28-Feeling-Istanbul-Ferries/
 
 İstanbul's ferry network from OpenStreetMap (route=ferry, ferry piers), drawn in gold over a dark 3D city. Lines that connect Europe and Asia glow; ferries are animated along the lines (not live positions). Click a pier to see every line that calls there and the piers it reaches on the other continent.
 
