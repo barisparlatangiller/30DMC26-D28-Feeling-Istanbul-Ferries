@@ -3,7 +3,7 @@
   const S = D.stats, R = D.routes, P = D.piers;
   const fmt = n => Math.round(n).toLocaleString("en-US");
   document.getElementById("kp").innerHTML = `<div><b>${S.routes}</b><span>ferry lines in OpenStreetMap</span></div><div><b>${S.cross}</b><span>of them cross between Europe and Asia</span></div>
-    <div><b>${S.piers_eu} · ${S.piers_as}</b><span>piers in Europe · in Asia</span></div><div><b>${fmt(S.km)} km</b><span>of sea routes, ${fmt(S.km_cross)} km of them crossing</span></div>`;
+    <div><b>${S.piers_eu} · ${S.piers_as}</b><span>piers in Europe · in Asia</span></div><div><b>${S.short.km.toFixed(1)} km</b><span>the shortest crossing: ${S.short.name.replace(" - ", " → ")}</span></div>`;
   const prot = new pmtiles.Protocol(); maplibregl.addProtocol("pmtiles", prot.tile);
   const FILM = /film=1/.test(location.search);
   const map = new maplibregl.Map({ container: "map", bounds: [[28.85, 40.85], [29.15, 41.2]], fitBoundsOptions: { padding: 30 }, pitch: 52, bearing: -18, maxPitch: 75, antialias: true, attributionControl: { compact: true, customAttribution: "© OpenStreetMap contributors" },
@@ -20,7 +20,7 @@
   const boats = t => ({ type: "FeatureCollection", features: paths.map(p => { const u = ((t * 0.018 / Math.max(0.3, p.L * 20)) + p.off) % 1; const pp = (u < .5 ? u * 2 : 2 - u * 2); return { type: "Feature", properties: { x: p.x ? 1 : 0, on: sel === null || P[sel].r.includes(p.i) ? 1 : 0 }, geometry: { type: "Point", coordinates: at(p, pp) } }; }) });
   map.on("load", () => {
     map.addSource("land", { type: "geojson", data: LAND });
-    map.addLayer({ id: "land", type: "fill", source: "land", paint: { "fill-color": "#141a22" } });
+    map.addLayer({ id: "land", type: "fill", source: "land", paint: { "fill-color": "#19212b" } });
     map.addLayer({ id: "coast", type: "line", source: "land", paint: { "line-color": "#2b3542", "line-width": 0.8 } });
     map.addSource("p", { type: "geojson", data: { type: "FeatureCollection", features: pf } });
     map.addLayer({ id: "pglow", type: "circle", source: "p", paint: { "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 10, 18, 14, 140, 16, 420], "circle-color": "#f2b84b", "circle-blur": 1, "circle-opacity": ["interpolate", ["linear"], ["zoom"], 10, 0.14, 14, 0.2] } });

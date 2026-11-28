@@ -1,0 +1,18 @@
+@font-face { font-family: Inter; font-weight: 400; src: url(/ff/inter/inter-latin-400-normal.woff2); } @font-face { font-family: Inter; font-weight: 600; src: url(/ff/inter/inter-latin-600-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 400; src: url(/ff/inter/inter-latin-ext-400-normal.woff2); unicode-range: U+0100-024F; } @font-face { font-family: Inter; font-weight: 600; src: url(/ff/inter/inter-latin-ext-600-normal.woff2); unicode-range: U+0100-024F; }
+@font-face { font-family: Fraunces; font-weight: 700; src: url(/ff/x/fraunces-latin-700-normal.woff2); } @font-face { font-family: Fraunces; font-weight: 500; src: url(/ff/x/fraunces-latin-500-normal.woff2); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; src: url(/ff/x/jetbrains-mono-latin-500-normal.woff2); }
+body.film #hd { display: none; } body.film #map { inset: 0; } body.film .maplibregl-ctrl-attrib { display: none; }
+#fo { position: absolute; inset: 0; pointer-events: none; z-index: 5; color: #f2ede4; font-family: Inter, sans-serif; }
+#fo .top { position: absolute; left: 0; right: 0; top: 0; padding: 44px 52px 110px; background: linear-gradient(#0b1016 55%, rgba(11,16,22,0)); }
+#fo .eb { font: 500 20px "JetBrains Mono", monospace; letter-spacing: .06em; color: #8f99a6; text-transform: uppercase; }
+#fo h1 { font: 700 76px/1.02 Fraunces, serif; margin: 14px 0 8px; } #fo h1 em { color: #f2b84b; font-style: italic; font-weight: 500; }
+#fo .tr { font: italic 500 30px Fraunces, serif; color: #8f99a6; }
+#fo .cap { position: absolute; left: 52px; right: 52px; bottom: 110px; background: rgba(14,20,27,.92); border: 1px solid #2a3440; border-radius: 22px; padding: 26px 30px; opacity: 0; }
+#fo .cap .k { font: 500 18px "JetBrains Mono", monospace; color: #8f99a6; letter-spacing: .05em; text-transform: uppercase; }
+#fo .cap b.n { display: inline-block; font: 700 84px/1 Fraunces, serif; color: #f2b84b; margin: 8px 18px 0 0; vertical-align: middle; }
+#fo .cap span { display: inline-block; vertical-align: middle; font: 400 28px/1.3 Inter; max-width: 700px; }
+#fo .ft { position: absolute; left: 0; right: 0; bottom: 0; padding: 50px 52px 34px; background: linear-gradient(rgba(11,16,22,0), #0b1016 50%); font: 400 16px/1.4 Inter; color: #6e7884; }
+#fo .out { position: absolute; left: 52px; right: 52px; top: 420px; text-align: left; opacity: 0; }
+#fo .out h2 { font: 700 70px/1.05 Fraunces, serif; margin: 0 0 18px; } #fo .out h2 em { color: #f2b84b; font-weight: 500; }
+#fo .out p { font: 400 28px/1.4 Inter; color: #c9cfd6; margin: 0; }
